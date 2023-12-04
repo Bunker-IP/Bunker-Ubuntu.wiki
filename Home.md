@@ -138,3 +138,6 @@ Bunker-[IP] don't add duplicate match or duplicate manual adding.
 ![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/firewall/BunkerIP-Firewall-Auto-Insert-IP-Bunker-Deny-All.JPG)
 
 **NOTE:** This option insert all the ip address in **ip.bunker** DB to the UFW (Ubuntu FireWall) Deny All Rule
+
+More info coming soon...
+Working on DATA
