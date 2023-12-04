@@ -1,1 +1,2 @@
-Bunker-IP v1.0-BETA Release by y2k
+Bunker-IP v1.0-BETA
+All Rights Reserved 23-2024
