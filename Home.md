@@ -139,5 +139,74 @@ Bunker-[IP] don't add duplicate match or duplicate manual adding.
 
 **NOTE:** This option insert all the ip address in **ip.bunker** DB to the UFW (Ubuntu FireWall) Deny All Rule
 
-More info coming soon...
-Working on DATA
+
+## Bunker-[IP] - Web Server Menu
+
+![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/Apache2/BunkerIP-Menu-Web-Server.PNG)
+
+**NOTE:** If you got Apache2 running in your server, You don't need tu run apache2 install in option 1
+
+
+## Bunker-[IP] - Web Server Menu - Vhost/Domain
+
+
+![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/Apache2/Apache2-vhost-create.PNG)
+
+**NOTE:** With Bunker-[IP] You can create auto vhost/domain for your website. You can create multiple vhost/domain because Binker-IP Run a multisite.
+
+**NOTE:** Basic Apache2 config always going to show in port 80, if you got that port running with nginx going to have some problems.
+
+
+## Bunker-[IP] - Web Server Menu - HTML5/CSS3
+
+
+![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/Apache2/Apache2-html5-css3-web.PNG)
+
+**NOTE:** With this option Bunker-[IP] Install a Simple HTML5/CSS3 Web Template info from bunker. You can custom this theme.
+
+**NOTE:** If you don't like this template, Bunker-[IP] Got some responsive templates with Bootstrap 5, check option menu 4.
+
+
+## Bunker-[IP] - Web Server Menu - Bootstrap Web Template
+
+
+![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/Apache2/apache2-template-bootstrap5-first-template.PNG)
+
+**NOTE:** This option install a full Responsive Web Template with Bootstrap 5. You can check documentation from that template install in your dir.
+
+**NOTE:** All this template are design and code from other people, not code from us. If you got any issue with the template check doc about the theme you choose.
+
+
+## Bunker-[IP] - Web Server Menu - Check Sites DIR
+
+**NOTE:** With Bunker-[IP] Multisites check, You can always see all domain you got in your Apache2 Web Server.
+
+**NOTE:** You can Add, Delete and see in real time, what domain you are running with a web.
+
+**NOTE:** If the domain is disable, not going to show the result in this view. All this vhost/domains are sites-availables.
+
+![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/Apache2/Apache-domain-multisite-domain-show.PNG)
+
+
+## Bunker-[IP] - Web Server Menu - Install Certbot SSL
+
+**NOTE:** With this option if you don't got install Certbot SSL in your system Bunker-[IP] Going to install it for you.
+
+**NOTE:** If you got Certbot SSL Install in your system, you don't need this option  6.
+
+**NOTE:** In can you got Certbot SSL Install in your system, you need to run option 7.
+
+![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/Apache2/apache2-running-ssl-web.PNG)
+
+
+## Bunker-[IP] - Web Server Menu - Delete WebSite from Server
+
+**NOTE:** With Bunker-[IP] You can always remove the domain you don't use or mistake domain create.
+
+**NOTE:** You always can check vhost/domain before creating a new one for make sure you don't re-write docs/dir
+
+![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/Apache2/apache2-delete-vhost-domain-web.PNG)
+
+**NOTE:** All vhost/domain you remove from Apache2 with Bunker-[IP] going to be free again for add a new website.
+
+**NOTE:** You just need to create again the same vhost/domain
