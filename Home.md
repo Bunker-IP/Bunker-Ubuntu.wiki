@@ -210,3 +210,19 @@ Bunker-[IP] don't add duplicate match or duplicate manual adding.
 **NOTE:** All vhost/domain you remove from Apache2 with Bunker-[IP] going to be free again for add a new website.
 
 **NOTE:** You just need to create again the same vhost/domain
+
+
+## Bunker-[IP] - Web Server Menu - Template with Bootstrap5
+
+![alt text](https://raw.githubusercontent.com/Bunker-IP/BunkerIP-Help/main/bunker-img/Apache2/apache2-multisite-bootstrap5-templates-web.PNG)
+
+**NOTE:** With Bunker-[IP] You can install bootstrap 5 templates full responsive web.
+
+**NOTE:** CATEGORYS
+
+1. Bussiness
+2. Landing Web
+3. DashBoards
+4. Store
+5. Corporate
+
