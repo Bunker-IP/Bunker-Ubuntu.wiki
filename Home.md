@@ -226,3 +226,6 @@ Bunker-[IP] don't add duplicate match or duplicate manual adding.
 4. Store
 5. Corporate
 
+**NOTE:** After you choose the template you need, you need to add a vhost/domain you want to install this template.
+
+**NOTE:**  If the vhost/domain is not config, the template is not going to be install. You can always check for web status domain list.
